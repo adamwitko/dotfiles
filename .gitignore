@@ -8,3 +8,19 @@ Brewfile.lock.json
 
 nvim/.config/*
 !nvim/.config/nvim
+
+### Packer ###
+**/packer_compiled.lua
+
+### Lua ###
+*.luac
+luac.out
+
+### Zsh ###
+.zsh_history
+.zsh_history.*
+.zcompdump*
+.zsh_sessions/
+*.zwc
+.p10k.zsh
+p10k-instant-prompt-*.zsh

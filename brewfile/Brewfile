@@ -1,49 +1,76 @@
+# Taps
 tap "aws/tap"
 tap "hashicorp/tap"
 tap "homebrew/bundle"
 tap "homebrew/cask"
 tap "homebrew/core"
-tap "null-dev/firefox-profile-switcher"
 tap "homebrew/cask-fonts"
-brew "six"
+tap "null-dev/firefox-profile-switcher"
+
+# Cloud & infrastructure
 brew "awscli"
-brew "brotli"
+brew "aws/tap/aws-sam-cli"
 brew "cfn-lint"
+brew "hashicorp/tap/terraform-ls"
+brew "terraform"
+brew "vault"
+
+# Version control
 brew "diff-so-fancy"
-brew "fzf"
-brew "gdbm"
 brew "git"
-brew "jq"
-brew "k6"
 brew "lazygit"
-brew "tree-sitter"
+
+# Search & CLI utilities
+brew "fzf"
+brew "jq"
+brew "ripgrep"
+brew "the_silver_searcher"
+brew "tree"
+brew "wakeonlan"
+
+# Editor
 brew "neovim"
+brew "tree-sitter"
+
+# JavaScript & Node
 brew "node"
 brew "nvm"
-brew "openjdk"
+brew "yarn"
+
+# Python
 brew "pipenv"
 brew "pyenv"
 brew "python@3.8"
-brew "ripgrep"
+
+# Java
+brew "openjdk"
+
+# Rust
 brew "rust"
+
+# Shell & formatting
 brew "shellcheck"
 brew "shfmt"
-brew "stow"
-brew "terraform"
-brew "the_silver_searcher"
-brew "tree"
-brew "vault"
-brew "yarn"
 brew "zsh-autosuggestions"
-brew "aws/tap/aws-sam-cli"
-brew "hashicorp/tap/terraform-ls"
+
+# Dotfiles & misc
+brew "brotli"
+brew "gdbm"
+brew "six"
+brew "stow"
+
+# Testing & performance
+brew "k6"
+
+# Browser extensions
 brew "null-dev/firefox-profile-switcher/firefox-profile-switcher-connector"
-brew "zellij"
-brew "wakeonlan"
+
+# Fonts
 brew "font-jetbrains-mono"
+
+# GUI applications
 cask "insomnia"
 cask "iterm2"
 cask "ngrok"
 cask "postman"
 cask "spotify"
-cask "proxyman"

@@ -11,7 +11,8 @@
     "html",
     "json",
     "react",
-    "scala"
+    "scala",
+    "rust"
   ],
   "diagnostic.enable": true,
   "diagnostic.errorSign": "✘",
@@ -33,5 +34,13 @@
       "initializationOptions": {},
       "settings": {}
     }
-  }
+  },
+  "eslint.packageManager": "pnpm",
+  "rust-analyzer.enable": true,
+  "workspace.ignoredFolders": [
+    "$HOME",
+    "$HOME/.cargo/**",
+    "$HOME/.rustup/**"
+  ],
+  "snippets.ultisnips.pythonPrompt": false
 }
